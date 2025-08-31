@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+/* @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap'); */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ---- migrated from src/index.css ---- */
+@import "tailwindcss";
+
+.award-img {
+    @apply w-[250px] h-[120px] object-contain; /* yaha size control hoga */
+  }
+ 
+ /* Swiper arrows default hidden */
+.features-swiper .swiper-button-next,
+.features-swiper .swiper-button-prev {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  color: #2563eb; /* 👈 Tailwind blue-600 */
+}
+
+/* Jab hover kare tab visible */
+.features-swiper:hover .swiper-button-next,
+.features-swiper:hover .swiper-button-prev {
+  opacity: 1;
+}
+html {
+  scroll-behavior: smooth;
+}
